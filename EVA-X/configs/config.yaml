@@ -1,0 +1,12 @@
+# config.yaml for Chest X-ray Disease Detection
+
+checkpoint_path: "checkpoints/eva_x_small_patch16_merged520k_mim.pt"
+finetuned_checkpoint_path: "checkpoints/eva_x_small_patch16_merged520k_mim_chexpert.pth"
+num_classes: 14
+labels_path: "labels.json"
+threshold: 0.5
+device: "auto" # "auto", "cuda", "mps", "cpu"
+image_size: 224
+temperature: 1.0 # Optional temperature scaling for confidence calibration
+top_k: 3
+freeze_backbone: true # If true, freeze backbone weights during training

@@ -1,0 +1,12 @@
+{
+    "predictions": [
+        {
+            "disease": "Atelectasis",
+            "probability": 0.5001
+        },
+        {
+            "disease": "Cardiomegaly",
+            "probability": 0.5001
+        }
+    ]
+}
